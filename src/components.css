@@ -1,0 +1,93 @@
+.headshot{
+    width:317px;
+    height:auto;
+    
+}
+.main{
+    display: flex;
+    background-color: #23252C;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.me{
+    background-color: #1A1B21;
+    
+}
+.Name{
+    padding-top: 15px;
+    color: #FFFFFF;
+    font-size: 25px;
+}
+.desc{
+    padding-bottom: 5px;
+    color: #F3BF99;
+    font-size: 12px;
+}
+.website{
+    color: #FFFFFF;
+    font-size: 10px;
+}
+.info{
+    display: block;
+    text-align: center;
+}
+.btns{
+    height:34px;
+    width: 115px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.ButtonContainer{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    gap:10px;
+    
+}
+#btn2{
+    display: inline-flex;
+    background-color: #5093E2;
+    color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+}
+#btn1{
+    display: inline-flex;
+    background-color: #FFFFFF;
+    color:#374151;
+    justify-content: center;
+    align-items: center;
+}
+.about-main{
+    font-size: 16px;
+    color: #F5F5F5;
+}
+.about-desc{
+    font-size: 10px;
+    max-width: 247px;
+    color:#DCDCDC;
+    
+}
+.about-container{
+    padding-left: 40px;
+    background-color: #1A1B21;
+    padding-bottom: 15px;
+}
+.interest-container{
+    padding-left: 40px;
+    background-color: #1A1B21;
+    padding-bottom:45px;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #161619;
+    height: auto;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    gap:25px;
+}
